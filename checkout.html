@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checkout • Henry Luxury</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://js.paystack.co/v2/inline.js"></script>
+</head>
+<body class="checkout-body">
+    <!-- Back Arrow -->
+    <a href="index.html" class="back-arrow">
+    &#8592;
+    </a>
+
+  <div class="checkout-container">
+
+    <h1 class="checkout-title">Checkout</h1>
+
+    <div class="checkout-grid">
+
+      
+      <div class="checkout-section">
+        <h2>Billing Details</h2>
+
+        <label>Full Name</label>
+        <input id="name" type="text" placeholder="John Doe">
+
+        <label>Email Address</label>
+        <input id="email" type="email" placeholder="john@email.com">
+
+        <label>Phone Number</label>
+        <input id="number" type="text" placeholder="+234 812 345 6789">
+
+        <label>Delivery Address</label>
+        <textarea id="delivery" placeholder="Enter full delivery address..."></textarea>
+      </div>
+
+      
+      <div id="cart-empty-js" class="summary-section">
+  <h2>Order Summary</h2>
+        
+  <div id="cart-js">
+
+    
+
+  </div>
+
+  <div id="js-pricing-summary" class="summary-item total">
+    <!-- <p>Total</p>
+    <span>₦0.00</span>
+  </div> -->
+
+  
+</div>
+<button  id="payButton" class="checkout-btn">Proceed to Payment</button>
+
+    </div>
+  </div>
+  <script src="checkout/cart.js" type="module"></script>
+  <script src="checkout/checkout.js" type="module"></script>
+  <script src="checkout/pricing.js" type="module"></script>
+  <script src="checkout/pricing.js" type="module"></script>
+</body>
+</html>
